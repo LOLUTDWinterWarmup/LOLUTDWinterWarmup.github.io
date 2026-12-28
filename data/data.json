@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:52:17.037973Z",
+  "lastUpdated": "2026-12-28T06:40:55.162429Z",
   "players": [
     {
       "time": null,
@@ -80,10 +80,10 @@
       "profileIconId": 581,
       "tier": "Diamond",
       "division": 2,
-      "lp": 22,
-      "lpGained": 150,
-      "wins": 243,
-      "losses": 249
+      "lp": 0,
+      "lpGained": 128,
+      "wins": 244,
+      "losses": 251
     },
     {
       "time": null,
@@ -168,10 +168,10 @@
       "profileIconId": 5630,
       "tier": "Master",
       "division": 1,
-      "lp": 3,
-      "lpGained": -200,
-      "wins": 84,
-      "losses": 95
+      "lp": 30,
+      "lpGained": -173,
+      "wins": 85,
+      "losses": 97
     },
     {
       "time": null,
@@ -527,12 +527,12 @@
       "time": null,
       "riotId": "NewJungler21#eh112",
       "profileIconId": 6085,
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 0,
-      "lpGained": -28,
+      "tier": "Platinum",
+      "division": 1,
+      "lp": 75,
+      "lpGained": -53,
       "wins": 339,
-      "losses": 338
+      "losses": 339
     },
     {
       "time": null,
@@ -617,10 +617,10 @@
       "profileIconId": 4958,
       "tier": "Master",
       "division": 1,
-      "lp": 623,
-      "lpGained": 684,
-      "wins": 305,
-      "losses": 294
+      "lp": 617,
+      "lpGained": 678,
+      "wins": 306,
+      "losses": 296
     },
     {
       "time": null,
