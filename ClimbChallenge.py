@@ -162,7 +162,6 @@ if os.path.exists(output_path):
 # so manual edits survive the next run.
 MANUAL_ADJUSTMENT_FIELDS = [
     "startedDiamond", "startedEmerald", "decayedFromGM",
-    "isStudent", "isAlumni", "isFriend",
 ]
 
 
