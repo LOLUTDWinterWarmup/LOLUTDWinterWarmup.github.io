@@ -138,10 +138,8 @@ with open(csv_path, newline="", encoding="utf-8") as f:
         players.append(newPlayer)
 
 
-# --- Load the previous data.json (if it exists) so we can carry forward
-# whether each player has EVER reached Master+ during the challenge.
-# Without this, every run would only know the player's CURRENT tier,
-# and someone who hit Master then dropped back to Diamond would lose the flag.
+# --- Load the previous data.json (if it exists) so a player whose fetch
+# fails this run keeps their last known stats.
 output_path = os.path.join(os.path.dirname(__file__), "data", "data.json")
 previous_player_data = {}
 
@@ -154,16 +152,6 @@ if os.path.exists(output_path):
     except (json.JSONDecodeError, KeyError):
         # If the old file is missing/corrupt, just start fresh — don't crash the run
         previous_player_data = {}
-
-# Fields the user sets by hand in data.json to apply LP-effectiveness
-# adjustments on the leaderboard (see index.html for how they're used).
-# The script never computes these — it only carries forward whatever
-# value was already sitting in the previous data.json for that player,
-# so manual edits survive the next run.
-MANUAL_ADJUSTMENT_FIELDS = [
-    "startedDiamond", "startedEmerald", "decayedFromGM",
-]
-
 
 for user in players:
     username = user.Name
@@ -234,9 +222,6 @@ def player_to_dict(p):
         carried["time"] = None
         return carried
 
-    reached_master_now = p.CurrentRankTier.upper() in MASTER_PLUS_TIERS if p.CurrentRankTier else False
-    reached_master_ever = prev.get("reachedMaster", False) or reached_master_now
-
     result = {
         "time": None,
         "riotId": riot_id_escaped,
@@ -247,13 +232,7 @@ def player_to_dict(p):
         "lpGained": lp_gained,
         "wins": wins_gained,
         "losses": losses_gained,
-        "reachedMaster": reached_master_ever,
     }
-
-    # Carry forward manual adjustment flags as-is — these are edited by hand
-    # in data.json and the script must never overwrite them with a default.
-    for field in MANUAL_ADJUSTMENT_FIELDS:
-        result[field] = prev.get(field, False)
 
     return result
 
