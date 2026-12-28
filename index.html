@@ -19,13 +19,9 @@
     --orange: #f0a030;
     --green: #3ec95f;
     --red: #e05a5a;
-    --purple: #b48af0;
     --gold: #ffd700;
     --silver: #c8ccd4;
     --bronze: #cd7f32;
-    --friend-yellow: #f0d030;
-    --alumni-orange: #f0a030;
-    --student-green: #3ec95f;
     --blue: #4d9dff;
   }
 
@@ -203,39 +199,6 @@
     gap: 8px;
   }
 
-  .master-tag,
-  .student-tag,
-  .alumni-tag,
-  .friend-tag {
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 0.03em;
-    border-radius: 999px;
-    padding: 2px 7px;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-
-  .student-tag {
-    color: var(--student-green);
-    border: 1px solid var(--student-green);
-  }
-
-  .alumni-tag {
-    color: var(--alumni-orange);
-    border: 1px solid var(--alumni-orange);
-  }
-
-  .friend-tag {
-    color: var(--friend-yellow);
-    border: 1px solid var(--friend-yellow);
-  }
-
-  .master-tag {
-    color: var(--purple);
-    border: 1px solid var(--purple);
-  }
-
   .rank-line {
     font-weight: 600;
     font-size: 15px;
@@ -300,12 +263,6 @@
 
   .lp-gained.positive .lp-value { color: var(--green); }
   .lp-gained.negative .lp-value { color: var(--red); }
-
-  .penalty-note {
-    font-size: 11px;
-    color: var(--purple);
-    margin-top: 3px;
-  }
 
   .record {
     font-weight: 600;
@@ -443,69 +400,8 @@
   </div>
 
 <script>
-  // Players who have reached Master+ at any point during the challenge have their
-  // total points counted at reduced effectiveness for leaderboard purposes.
-  // The exact reduction depends on manual flags set by hand in data.json:
-  //   decayedFromGM  -> 50%  (tagged Master+ but decayed down from GM+)
-  //   startedEmerald -> 50%  (tagged Master+ but started the challenge in Emerald)
-  //   startedDiamond -> 60%  (tagged Master+ but started the challenge in Diamond)
-  //   reachedMaster only (none of the above) -> 66% default
-  // Checked in this order — if more than one flag is true, the first match wins.
-  const MASTER_EFFECTIVENESS = 0.66;
-  const DECAYED_FROM_GM_EFFECTIVENESS = 0.5;
-  const STARTED_EMERALD_EFFECTIVENESS = 0.5;
-  const STARTED_DIAMOND_EFFECTIVENESS = 0.6;
-
-  // Manual, per-player penalty overrides, keyed by riotId. Applied independently
-  // of the Master+ decay system. Edit this map directly to add/remove penalties
-  // for specific players. Shown on the leaderboard as a "Reduced Gains" note,
-  // same as Master+ adjustments, but does NOT add the MASTER+ tag since the
-  // player may not be Master+.
   // Challenge start date — Aug 14, 2026, midnight Central US (CDT, UTC-5).
   const START_DATE = "2026-08-14T05:00:00Z";
-
-  const MANUAL_PENALTIES = {
-    "SkyCerberus#Azure": 0.3,
-    "angel devil#meow": 0.5,
-    "goat#benz": 0.3,
-  };
-
-  function getManualPenalty(p) {
-    return Object.prototype.hasOwnProperty.call(MANUAL_PENALTIES, p.riotId)
-      ? MANUAL_PENALTIES[p.riotId]
-      : null;
-  }
-
-  function getEffectiveness(p) {
-    const manual = getManualPenalty(p);
-    if (manual != null) return manual;
-    if (!p.reachedMaster) return 1;
-    if (p.decayedFromGM) return DECAYED_FROM_GM_EFFECTIVENESS;
-    if (p.startedEmerald) return STARTED_EMERALD_EFFECTIVENESS;
-    if (p.startedDiamond) return STARTED_DIAMOND_EFFECTIVENESS;
-    return MASTER_EFFECTIVENESS;
-  }
-
-  // Short label shown under a Master+ player's name, e.g. "40% Reduced Gains".
-  // Derived from getEffectiveness() so the percentage shown always matches the
-  // multiplier actually applied — except the plain-Master+ default, which is
-  // shown as a clean 33% (the real multiplier stays 0.66, this is display-only).
-  function getAdjustmentLabel(p) {
-    const manual = getManualPenalty(p);
-    if (manual != null) {
-      return `${Math.round((1 - manual) * 100)}% Reduced Gains`;
-    }
-    if (!p.reachedMaster) return "";
-    const isDefaultMasterOnly = !p.decayedFromGM && !p.startedEmerald && !p.startedDiamond;
-    const reductionPct = isDefaultMasterOnly ? 33 : Math.round((1 - getEffectiveness(p)) * 100);
-    return `${reductionPct}% Reduced Gains`;
-  }
-
-  // Shows the note whenever there's an active adjustment - Master+ decay OR
-  // a manual penalty - so manually-penalized non-Master+ players still see it.
-  function hasAdjustmentNote(p) {
-    return getManualPenalty(p) != null || p.reachedMaster;
-  }
 
   // Builds an op.gg summoner profile link from a "Name#Tag" riot ID.
   // e.g. "Bones#casts" -> https://op.gg/lol/summoners/na/Bones-casts
@@ -527,17 +423,7 @@
       const players = data.players;
       const board = document.getElementById("board");
 
-      // Compute each player's effective (leaderboard) LP.
-      // Players who have ever reached Master+ have their gained LP counted
-      // at MASTER_EFFECTIVENESS (66%) instead of 100%.
-      players.forEach((p) => {
-        const rawGained = p.lpGained;
-        p.effectiveLp = (rawGained > 0)
-          ? Math.round(rawGained * getEffectiveness(p))
-          : rawGained;
-      });
-
-      // Totals across all players, ignoring any Master+/manual reductions.
+      // Totals across all players.
       const totalGames = players.reduce((sum, p) => sum + p.wins + p.losses, 0);
       const totalLpChange = players.reduce((sum, p) => sum + p.lpGained, 0);
 
@@ -559,11 +445,11 @@
       document.getElementById("summaryBar").style.display = "flex";
 
       players
-        .sort((a, b) => b.effectiveLp - a.effectiveLp)
+        .sort((a, b) => b.lpGained - a.lpGained)
         .forEach((p, index) => {
           const winRate = Math.round((p.wins / (p.wins + p.losses)) * 100) || 0;
-          const gainedClass = p.effectiveLp > 0 ? "positive" : (p.effectiveLp < 0 ? "negative" : "");
-          const gainedSign = p.effectiveLp > 0 ? "+" : "";
+          const gainedClass = p.lpGained > 0 ? "positive" : (p.lpGained < 0 ? "negative" : "");
+          const gainedSign = p.lpGained > 0 ? "+" : "";
 
           const row = document.createElement("div");
           row.className = "row";
@@ -574,15 +460,14 @@
             <div class="placement">#${index + 1}</div>
             ${profileImg(p)}
             <div class="info">
-              <div class="name">${p.riotId}${p.isStudent ? '<span class="student-tag">STUDENT</span>' : ''}${p.isAlumni ? '<span class="alumni-tag">ALUMNI</span>' : ''}${p.isFriend ? '<span class="friend-tag">FRIEND</span>' : ''}${p.reachedMaster ? '<span class="master-tag">MASTER+</span>' : ''}</div>
+              <div class="name">${p.riotId}</div>
               <div class="rank-line">${formatRank(p)}${opggLink(p.riotId)}</div>
-              ${hasAdjustmentNote(p) ? `<div class="penalty-note">${getAdjustmentLabel(p)}</div>` : ''}
             </div>
             <div class="stats">
               ${rankIconImg(p.tier)}
               <div class="stats-text">
                 <div class="lp-gained ${gainedClass}">
-                  <span class="lp-value">LP Gained: ${gainedSign}${p.effectiveLp}</span>
+                  <span class="lp-value">LP Gained: ${gainedSign}${p.lpGained}</span>
                 </div>
                 <div class="record">${p.wins}W - ${p.losses}L (${winRate}%)</div>
               </div>
