@@ -77,8 +77,8 @@
     line-height: 1;
   }
 
-  h1 .climb { color: #6b3800; }
-  h1 .challenge { color: #0d4a1f; }
+  h1 .climb { color: #ffffff; }
+  h1 .challenge { color: #000000; }
 
   .subtitle {
     color: #222222;
@@ -649,6 +649,33 @@
     return p.division ? `${tier} ${p.division} - ${p.lp} LP` : `${tier} - ${p.lp} LP`;
   }
 
+</script>
+<!-- Snow overlay: delete this block to turn it off -->
+<style>
+  .snowflake {
+    position: fixed;
+    top: -20px;
+    color: #fff;
+    pointer-events: none; /* clicks pass through to the page */
+    z-index: 9999;
+    animation: snowfall linear infinite;
+  }
+  @keyframes snowfall {
+    to { transform: translateY(calc(100vh + 40px)); }
+  }
+</style>
+<script>
+  for (let i = 0; i < 60; i++) { // number of flakes
+    const flake = document.createElement("div");
+    flake.className = "snowflake";
+    flake.textContent = "❄";
+    flake.style.left = Math.random() * 98 + "vw";
+    flake.style.fontSize = 8 + Math.random() * 14 + "px";
+    flake.style.opacity = 0.4 + Math.random() * 0.6;
+    flake.style.animationDuration = 6 + Math.random() * 8 + "s";
+    flake.style.animationDelay = -Math.random() * 14 + "s"; // already falling on load
+    document.body.appendChild(flake);
+  }
 </script>
 </body>
 </html>
