@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T10:35:41.544939Z",
+  "lastUpdated": "2026-12-28T11:32:11.886458Z",
   "players": [
     {
       "time": null,
@@ -412,9 +412,9 @@
       "profileIconId": 6503,
       "tier": "Platinum",
       "division": 3,
-      "lp": 81,
-      "lpGained": -219,
-      "wins": 34,
+      "lp": 98,
+      "lpGained": -202,
+      "wins": 35,
       "losses": 43
     },
     {
