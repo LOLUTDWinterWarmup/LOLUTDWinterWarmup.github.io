@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T09:44:23.874721Z",
+  "lastUpdated": "2026-12-28T10:35:41.544939Z",
   "players": [
     {
       "time": null,
@@ -411,11 +411,11 @@
       "riotId": "Starlit Hearts#Stars",
       "profileIconId": 6503,
       "tier": "Platinum",
-      "division": 2,
-      "lp": 4,
-      "lpGained": -196,
+      "division": 3,
+      "lp": 81,
+      "lpGained": -219,
       "wins": 34,
-      "losses": 42
+      "losses": 43
     },
     {
       "time": null,
@@ -551,9 +551,9 @@
       "profileIconId": 7136,
       "tier": "Master",
       "division": 1,
-      "lp": 7,
-      "lpGained": 192,
-      "wins": 170,
+      "lp": 37,
+      "lpGained": 222,
+      "wins": 171,
       "losses": 161
     },
     {
