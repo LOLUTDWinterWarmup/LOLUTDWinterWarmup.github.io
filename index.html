@@ -31,48 +31,10 @@
 
   * { box-sizing: border-box; }
 
-  .slide-gif-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    pointer-events: none;
-    z-index: 9999;
-    overflow: hidden;
-    /* Hidden by default; JS adds .active only ~5% of the time */
-    display: none;
-  }
-
-  .slide-gif-overlay.active {
-    display: block;
-  }
-
-  .slide-gif {
-    position: absolute;
-    top: 50%;
-    left: 100%;
-    transform: translate(0, -50%);
-    width: 300px;
-    height: 300px;
-    animation: slideGifAcross 0.8s ease-out forwards,
-               slideGifFadeOut 0.5s ease-in 1.2s forwards;
-  }
-
-  @keyframes slideGifAcross {
-    from { left: 100%; }
-    to   { left: -770px; } /* slide fully off the left edge (width + buffer) */
-  }
-
-  @keyframes slideGifFadeOut {
-    from { opacity: 1; }
-    to   { opacity: 0; }
-  }
-
   body {
     margin: 0;
     min-height: 100vh;
-    background: linear-gradient(180deg, #0c3215 0%, #34220a 50%, #0a0d14 100%);
+    background: linear-gradient(180deg, #ffffff 0%, #1e5aa8 50%, #05070d 100%);
     font-family: 'Montserrat', 'Segoe UI', system-ui, -apple-system, sans-serif;
     color: var(--text-main);
     padding: 50px 24px 70px;
@@ -115,11 +77,11 @@
     line-height: 1;
   }
 
-  h1 .climb { color: var(--orange); }
-  h1 .challenge { color: #6fe08a; }
+  h1 .climb { color: #b35f00; }
+  h1 .challenge { color: #17702f; }
 
   .subtitle {
-    color: #cfcfcf;
+    color: #222222;
     margin-top: 15px;
     font-size: 24px;
   }
@@ -135,6 +97,7 @@
 
   .summary-stat {
     text-align: center;
+    color: #111111;
   }
 
   .summary-value {
@@ -143,21 +106,21 @@
     line-height: 1;
   }
 
-  .summary-value.positive { color: var(--green); }
-  .summary-value.negative { color: var(--red); }
+  .summary-value.positive { color: #17702f; }
+  .summary-value.negative { color: #a82a2a; }
 
   .summary-label {
     margin-top: 6px;
     font-size: 14px;
     font-weight: 600;
-    color: var(--text-sub);
+    color: #333333;
     text-transform: uppercase;
     letter-spacing: 0.04em;
   }
 
   .last-updated {
     text-align: center;
-    color: #b0b0b0;
+    color: #333333;
     font-size: 12px;
     margin-bottom: 24px;
   }
@@ -444,11 +407,6 @@
 </style>
 </head>
 <body>
-  <div class="slide-gif-overlay" id="slideGifOverlay">
-    <!-- PUT YOUR GIF PATH HERE -->
-    <img class="slide-gif" src="images/skeleton.gif" alt="">
-  </div>
-
   <div class="page">
     <header>
       <div class="header-inner">
@@ -485,14 +443,6 @@
   </div>
 
 <script>
-  // ---- Slide-in gif: only fires ~5% of the time on page load ----
-  (function () {
-    const SLIDE_GIF_CHANCE = 0.05; // 5%
-    if (Math.random() < SLIDE_GIF_CHANCE) {
-      document.getElementById("slideGifOverlay").classList.add("active");
-    }
-  })();
-
   // Players who have reached Master+ at any point during the challenge have their
   // total points counted at reduced effectiveness for leaderboard purposes.
   // The exact reduction depends on manual flags set by hand in data.json:
