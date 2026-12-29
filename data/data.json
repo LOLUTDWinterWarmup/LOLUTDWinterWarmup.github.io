@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T23:28:11.331206Z",
+  "lastUpdated": "2026-12-29T00:31:37.345709Z",
   "players": [
     {
       "time": null,
@@ -259,10 +259,10 @@
       "profileIconId": 3569,
       "tier": "Diamond",
       "division": 3,
-      "lp": 6,
-      "lpGained": -12,
-      "wins": 10,
-      "losses": 8
+      "lp": 16,
+      "lpGained": -2,
+      "wins": 11,
+      "losses": 9
     },
     {
       "time": null,
@@ -507,10 +507,10 @@
       "profileIconId": 4396,
       "tier": "Master",
       "division": 1,
-      "lp": 819,
-      "lpGained": -96,
-      "wins": 209,
-      "losses": 217
+      "lp": 813,
+      "lpGained": -102,
+      "wins": 210,
+      "losses": 218
     },
     {
       "time": null,
