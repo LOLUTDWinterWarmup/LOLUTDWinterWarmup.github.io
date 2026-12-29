@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T13:47:55.410525Z",
+  "lastUpdated": "2026-12-29T14:31:17.140189Z",
   "players": [
     {
       "time": null,
@@ -47,9 +47,9 @@
       "profileIconId": 3478,
       "tier": "Master",
       "division": 1,
-      "lp": 404,
-      "lpGained": 477,
-      "wins": 366,
+      "lp": 432,
+      "lpGained": 505,
+      "wins": 367,
       "losses": 361
     },
     {
@@ -201,10 +201,10 @@
       "profileIconId": 6402,
       "tier": "Diamond",
       "division": 3,
-      "lp": 53,
-      "lpGained": 149,
+      "lp": 33,
+      "lpGained": 129,
       "wins": 241,
-      "losses": 235
+      "losses": 236
     },
     {
       "time": null,
@@ -504,13 +504,13 @@
     {
       "time": null,
       "riotId": "Smoke Criminal#NA2",
-      "profileIconId": 4396,
+      "profileIconId": 4293,
       "tier": "Master",
       "division": 1,
-      "lp": 840,
-      "lpGained": -75,
+      "lp": 774,
+      "lpGained": -141,
       "wins": 211,
-      "losses": 218
+      "losses": 220
     },
     {
       "time": null,
