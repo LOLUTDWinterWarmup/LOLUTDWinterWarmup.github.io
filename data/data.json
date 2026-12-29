@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T09:36:53.604663Z",
+  "lastUpdated": "2026-12-29T10:35:35.278048Z",
   "players": [
     {
       "time": null,
@@ -200,10 +200,10 @@
       "riotId": "kdc#hxh",
       "profileIconId": 6402,
       "tier": "Diamond",
-      "division": 4,
-      "lp": 93,
-      "lpGained": 89,
-      "wins": 236,
+      "division": 3,
+      "lp": 33,
+      "lpGained": 129,
+      "wins": 238,
       "losses": 233
     },
     {
@@ -412,10 +412,10 @@
       "profileIconId": 6503,
       "tier": "Platinum",
       "division": 3,
-      "lp": 29,
-      "lpGained": -271,
+      "lp": 6,
+      "lpGained": -294,
       "wins": 35,
-      "losses": 46
+      "losses": 47
     },
     {
       "time": null,
@@ -551,9 +551,9 @@
       "profileIconId": 7136,
       "tier": "Master",
       "division": 1,
-      "lp": 7,
-      "lpGained": 192,
-      "wins": 172,
+      "lp": 67,
+      "lpGained": 252,
+      "wins": 174,
       "losses": 163
     },
     {
