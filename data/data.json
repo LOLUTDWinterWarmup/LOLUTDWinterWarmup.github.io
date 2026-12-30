@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T04:41:16.698544Z",
+  "lastUpdated": "2026-12-30T05:39:15.985259Z",
   "players": [
     {
       "time": null,
@@ -166,12 +166,12 @@
       "time": null,
       "riotId": "jxu#333",
       "profileIconId": 5630,
-      "tier": "Master",
+      "tier": "Diamond",
       "division": 1,
-      "lp": 0,
-      "lpGained": -203,
-      "wins": 86,
-      "losses": 100
+      "lp": 96,
+      "lpGained": -207,
+      "wins": 87,
+      "losses": 101
     },
     {
       "time": null,
@@ -259,10 +259,10 @@
       "profileIconId": 3569,
       "tier": "Diamond",
       "division": 3,
-      "lp": 35,
-      "lpGained": 17,
-      "wins": 14,
-      "losses": 13
+      "lp": 41,
+      "lpGained": 23,
+      "wins": 15,
+      "losses": 14
     },
     {
       "time": null,
@@ -617,10 +617,10 @@
       "profileIconId": 4958,
       "tier": "Master",
       "division": 1,
-      "lp": 874,
-      "lpGained": 935,
+      "lp": 841,
+      "lpGained": 902,
       "wins": 316,
-      "losses": 298
+      "losses": 299
     },
     {
       "time": null,
