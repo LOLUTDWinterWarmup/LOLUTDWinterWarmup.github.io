@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T22:25:13.102671Z",
+  "lastUpdated": "2026-12-30T23:19:31.558246Z",
   "players": [
     {
       "time": null,
@@ -496,9 +496,9 @@
       "profileIconId": 5029,
       "tier": "Platinum",
       "division": 2,
-      "lp": 18,
-      "lpGained": 13,
-      "wins": 55,
+      "lp": 36,
+      "lpGained": 31,
+      "wins": 56,
       "losses": 58
     },
     {
@@ -617,9 +617,9 @@
       "profileIconId": 4958,
       "tier": "Master",
       "division": 1,
-      "lp": 664,
-      "lpGained": 725,
-      "wins": 318,
+      "lp": 691,
+      "lpGained": 752,
+      "wins": 319,
       "losses": 306
     },
     {
@@ -647,7 +647,7 @@
     {
       "time": null,
       "riotId": "ttv hayydennee#TWICE",
-      "profileIconId": 4829,
+      "profileIconId": 7,
       "tier": "Emerald",
       "division": 4,
       "lp": 17,
