@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T06:36:59.826119Z",
+  "lastUpdated": "2026-12-30T07:54:44.662356Z",
   "players": [
     {
       "time": null,
@@ -179,9 +179,9 @@
       "profileIconId": 6292,
       "tier": "Grandmaster",
       "division": 1,
-      "lp": 1496,
-      "lpGained": 1075,
-      "wins": 134,
+      "lp": 1554,
+      "lpGained": 1133,
+      "wins": 135,
       "losses": 109
     },
     {
@@ -259,10 +259,10 @@
       "profileIconId": 3569,
       "tier": "Diamond",
       "division": 3,
-      "lp": 64,
-      "lpGained": 46,
-      "wins": 16,
-      "losses": 14
+      "lp": 69,
+      "lpGained": 51,
+      "wins": 17,
+      "losses": 15
     },
     {
       "time": null,
@@ -617,10 +617,10 @@
       "profileIconId": 4958,
       "tier": "Master",
       "division": 1,
-      "lp": 775,
-      "lpGained": 836,
+      "lp": 709,
+      "lpGained": 770,
       "wins": 316,
-      "losses": 301
+      "losses": 303
     },
     {
       "time": null,
@@ -638,11 +638,11 @@
       "riotId": "oak#478",
       "profileIconId": 7175,
       "tier": "Emerald",
-      "division": 3,
-      "lp": 6,
-      "lpGained": 5,
+      "division": 4,
+      "lp": 66,
+      "lpGained": -35,
       "wins": 349,
-      "losses": 349
+      "losses": 351
     },
     {
       "time": null,
@@ -674,8 +674,8 @@
       "division": 1,
       "lp": 5,
       "lpGained": 618,
-      "wins": 112,
-      "losses": 108
+      "wins": 113,
+      "losses": 109
     },
     {
       "time": null,
