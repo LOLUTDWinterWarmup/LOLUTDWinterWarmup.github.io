@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T01:49:31.575052Z",
+  "lastUpdated": "2026-12-30T02:35:04.984763Z",
   "players": [
     {
       "time": null,
@@ -258,11 +258,11 @@
       "riotId": "Ngu#yen",
       "profileIconId": 3569,
       "tier": "Diamond",
-      "division": 3,
-      "lp": 0,
-      "lpGained": -18,
+      "division": 4,
+      "lp": 66,
+      "lpGained": -52,
       "wins": 11,
-      "losses": 11
+      "losses": 13
     },
     {
       "time": null,
@@ -411,11 +411,11 @@
       "riotId": "Starlit Hearts#Stars",
       "profileIconId": 6503,
       "tier": "Platinum",
-      "division": 3,
-      "lp": 6,
-      "lpGained": -294,
+      "division": 4,
+      "lp": 83,
+      "lpGained": -317,
       "wins": 35,
-      "losses": 47
+      "losses": 48
     },
     {
       "time": null,
@@ -529,9 +529,9 @@
       "profileIconId": 6085,
       "tier": "Emerald",
       "division": 4,
-      "lp": 0,
-      "lpGained": -28,
-      "wins": 345,
+      "lp": 19,
+      "lpGained": -9,
+      "wins": 346,
       "losses": 344
     },
     {
