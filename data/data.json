@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:19:31.558246Z",
+  "lastUpdated": "2026-12-31T00:17:58.227768Z",
   "players": [
     {
       "time": null,
@@ -155,11 +155,11 @@
       "time": null,
       "riotId": "JoeyJoJoJoey#Joey",
       "profileIconId": 6668,
-      "tier": "Diamond",
+      "tier": "Master",
       "division": 1,
-      "lp": 75,
-      "lpGained": 0,
-      "wins": 124,
+      "lp": 2,
+      "lpGained": 27,
+      "wins": 125,
       "losses": 117
     },
     {
@@ -529,10 +529,10 @@
       "profileIconId": 6085,
       "tier": "Emerald",
       "division": 4,
-      "lp": 93,
-      "lpGained": 65,
-      "wins": 351,
-      "losses": 345
+      "lp": 91,
+      "lpGained": 63,
+      "wins": 352,
+      "losses": 346
     },
     {
       "time": null,
@@ -617,9 +617,9 @@
       "profileIconId": 4958,
       "tier": "Master",
       "division": 1,
-      "lp": 691,
-      "lpGained": 752,
-      "wins": 319,
+      "lp": 718,
+      "lpGained": 779,
+      "wins": 320,
       "losses": 306
     },
     {
@@ -650,9 +650,9 @@
       "profileIconId": 7,
       "tier": "Emerald",
       "division": 4,
-      "lp": 17,
-      "lpGained": 492,
-      "wins": 89,
+      "lp": 52,
+      "lpGained": 527,
+      "wins": 91,
       "losses": 87
     },
     {
