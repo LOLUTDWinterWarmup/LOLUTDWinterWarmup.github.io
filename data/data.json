@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T04:40:41.512224Z",
+  "lastUpdated": "2026-12-31T05:38:35.089910Z",
   "players": [
     {
       "time": null,
@@ -79,11 +79,11 @@
       "riotId": "Denouth#GAPED",
       "profileIconId": 581,
       "tier": "Diamond",
-      "division": 2,
-      "lp": 0,
-      "lpGained": 128,
+      "division": 3,
+      "lp": 58,
+      "lpGained": 86,
       "wins": 244,
-      "losses": 251
+      "losses": 253
     },
     {
       "time": null,
@@ -551,9 +551,9 @@
       "profileIconId": 7136,
       "tier": "Master",
       "division": 1,
-      "lp": 30,
-      "lpGained": 215,
-      "wins": 176,
+      "lp": 60,
+      "lpGained": 245,
+      "wins": 177,
       "losses": 167
     },
     {
@@ -617,9 +617,9 @@
       "profileIconId": 4958,
       "tier": "Master",
       "division": 1,
-      "lp": 652,
-      "lpGained": 713,
-      "wins": 320,
+      "lp": 679,
+      "lpGained": 740,
+      "wins": 321,
       "losses": 309
     },
     {
@@ -639,10 +639,10 @@
       "profileIconId": 7175,
       "tier": "Emerald",
       "division": 4,
-      "lp": 61,
-      "lpGained": -40,
+      "lp": 40,
+      "lpGained": -61,
       "wins": 353,
-      "losses": 356
+      "losses": 357
     },
     {
       "time": null,
