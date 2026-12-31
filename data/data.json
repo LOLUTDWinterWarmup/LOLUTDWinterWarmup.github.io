@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T11:32:07.564965Z",
+  "lastUpdated": "2026-12-31T12:29:57.860921Z",
   "players": [
     {
       "time": null,
@@ -549,12 +549,12 @@
       "time": null,
       "riotId": "Voltt#1103",
       "profileIconId": 7136,
-      "tier": "Master",
+      "tier": "Diamond",
       "division": 1,
-      "lp": 0,
-      "lpGained": 185,
+      "lp": 55,
+      "lpGained": 140,
       "wins": 179,
-      "losses": 171
+      "losses": 173
     },
     {
       "time": null,
