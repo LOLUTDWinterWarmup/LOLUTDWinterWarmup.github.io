@@ -279,6 +279,11 @@
     margin-top: 36px;
   }
 
+  /* Nudge the LP / record text right on wider screens */
+  @media (min-width: 641px) {
+    .stats-text { position: relative; left: 30px; }
+  }
+
   /* ---------- Mobile responsive styles ---------- */
   @media (max-width: 640px) {
     body {
