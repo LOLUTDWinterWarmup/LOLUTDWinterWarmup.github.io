@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T23:19:13.755314Z",
+  "lastUpdated": "2027-01-01T00:17:39.096754Z",
   "players": [
     {
       "time": null,
@@ -201,10 +201,10 @@
       "profileIconId": 6402,
       "tier": "Diamond",
       "division": 3,
-      "lp": 53,
-      "lpGained": 149,
+      "lp": 32,
+      "lpGained": 128,
       "wins": 245,
-      "losses": 239
+      "losses": 240
     },
     {
       "time": null,
@@ -258,10 +258,10 @@
       "riotId": "Ngu#yen",
       "profileIconId": 3569,
       "tier": "Diamond",
-      "division": 3,
-      "lp": 73,
-      "lpGained": 55,
-      "wins": 18,
+      "division": 2,
+      "lp": 17,
+      "lpGained": 99,
+      "wins": 20,
       "losses": 16
     },
     {
@@ -507,10 +507,10 @@
       "profileIconId": 4293,
       "tier": "Master",
       "division": 1,
-      "lp": 957,
-      "lpGained": 42,
+      "lp": 924,
+      "lpGained": 9,
       "wins": 218,
-      "losses": 221
+      "losses": 222
     },
     {
       "time": null,
@@ -551,9 +551,9 @@
       "profileIconId": 7136,
       "tier": "Diamond",
       "division": 1,
-      "lp": 21,
-      "lpGained": 106,
-      "wins": 182,
+      "lp": 63,
+      "lpGained": 148,
+      "wins": 184,
       "losses": 178
     },
     {
