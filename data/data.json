@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T13:46:59.188427Z",
+  "lastUpdated": "2027-01-01T14:38:31.625568Z",
   "players": [
     {
       "time": null,
@@ -40,10 +40,10 @@
       "profileIconId": 3478,
       "tier": "Master",
       "division": 1,
-      "lp": 480,
-      "lpGained": 3280,
-      "wins": 898,
-      "losses": 884
+      "lp": 476,
+      "lpGained": 3276,
+      "wins": 899,
+      "losses": 885
     },
     {
       "time": null,
