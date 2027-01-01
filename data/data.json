@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T08:00:45.870739Z",
+  "lastUpdated": "2027-01-01T09:40:47.901791Z",
   "players": [
     {
       "time": null,
@@ -227,9 +227,9 @@
       "profileIconId": 3569,
       "tier": "Diamond",
       "division": 2,
-      "lp": 48,
-      "lpGained": 2648,
-      "wins": 66,
+      "lp": 69,
+      "lpGained": 2669,
+      "wins": 67,
       "losses": 50
     },
     {
@@ -447,10 +447,10 @@
       "profileIconId": 7136,
       "tier": "Diamond",
       "division": 1,
-      "lp": 9,
-      "lpGained": 2709,
-      "wins": 512,
-      "losses": 493
+      "lp": 10,
+      "lpGained": 2710,
+      "wins": 513,
+      "losses": 494
     },
     {
       "time": null,
@@ -522,12 +522,12 @@
       "time": null,
       "riotId": "oak#478",
       "profileIconId": 7175,
-      "tier": "Emerald",
-      "division": 4,
-      "lp": 0,
-      "lpGained": 2000,
-      "wins": 710,
-      "losses": 723
+      "tier": "Platinum",
+      "division": 1,
+      "lp": 93,
+      "lpGained": 1993,
+      "wins": 711,
+      "losses": 725
     },
     {
       "time": null,
