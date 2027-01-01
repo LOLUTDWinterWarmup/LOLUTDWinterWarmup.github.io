@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T03:38:06.355277Z",
+  "lastUpdated": "2027-01-01T04:00:58.296395Z",
   "players": [
     {
       "time": null,
@@ -8,9 +8,9 @@
       "tier": "Diamond",
       "division": 2,
       "lp": 5,
-      "lpGained": -231,
-      "wins": 135,
-      "losses": 143
+      "lpGained": 2605,
+      "wins": 364,
+      "losses": 363
     },
     {
       "time": null,
@@ -19,9 +19,9 @@
       "tier": "Diamond",
       "division": 4,
       "lp": 63,
-      "lpGained": -290,
-      "wins": 16,
-      "losses": 29
+      "lpGained": 2463,
+      "wins": 181,
+      "losses": 179
     },
     {
       "time": null,
@@ -48,9 +48,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 452,
-      "lpGained": 525,
-      "wins": 370,
-      "losses": 363
+      "lpGained": 3252,
+      "wins": 897,
+      "losses": 884
     },
     {
       "time": null,
@@ -59,9 +59,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 582,
-      "lpGained": 768,
-      "wins": 103,
-      "losses": 79
+      "lpGained": 3382,
+      "wins": 276,
+      "losses": 273
     },
     {
       "time": null,
@@ -70,9 +70,9 @@
       "tier": "Diamond",
       "division": 4,
       "lp": 22,
-      "lpGained": 113,
-      "wins": 64,
-      "losses": 58
+      "lpGained": 2422,
+      "wins": 162,
+      "losses": 143
     },
     {
       "time": null,
@@ -81,9 +81,9 @@
       "tier": "Diamond",
       "division": 3,
       "lp": 16,
-      "lpGained": 44,
-      "wins": 244,
-      "losses": 255
+      "lpGained": 2516,
+      "wins": 556,
+      "losses": 556
     },
     {
       "time": null,
@@ -92,9 +92,9 @@
       "tier": "Platinum",
       "division": 4,
       "lp": 58,
-      "lpGained": 458,
-      "wins": 61,
-      "losses": 44
+      "lpGained": 1658,
+      "wins": 160,
+      "losses": 149
     },
     {
       "time": null,
@@ -103,9 +103,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 0,
-      "lpGained": -63,
-      "wins": 34,
-      "losses": 40
+      "lpGained": 2000,
+      "wins": 109,
+      "losses": 105
     },
     {
       "time": null,
@@ -114,9 +114,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 41,
-      "lpGained": -18,
-      "wins": 3,
-      "losses": 7
+      "lpGained": 2041,
+      "wins": 33,
+      "losses": 22
     },
     {
       "time": null,
@@ -125,9 +125,9 @@
       "tier": "Gold",
       "division": 3,
       "lp": 73,
-      "lpGained": 293,
-      "wins": 13,
-      "losses": 10
+      "lpGained": 1373,
+      "wins": 22,
+      "losses": 19
     },
     {
       "time": null,
@@ -136,9 +136,9 @@
       "tier": "Diamond",
       "division": 2,
       "lp": 75,
-      "lpGained": 320,
-      "wins": 73,
-      "losses": 65
+      "lpGained": 2675,
+      "wins": 101,
+      "losses": 97
     },
     {
       "time": null,
@@ -147,9 +147,9 @@
       "tier": "Platinum",
       "division": 3,
       "lp": 85,
-      "lpGained": 99,
-      "wins": 54,
-      "losses": 60
+      "lpGained": 1785,
+      "wins": 71,
+      "losses": 77
     },
     {
       "time": null,
@@ -158,9 +158,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 2,
-      "lpGained": 27,
-      "wins": 125,
-      "losses": 117
+      "lpGained": 2802,
+      "wins": 410,
+      "losses": 365
     },
     {
       "time": null,
@@ -169,9 +169,9 @@
       "tier": "Diamond",
       "division": 1,
       "lp": 76,
-      "lpGained": -227,
-      "wins": 87,
-      "losses": 102
+      "lpGained": 2776,
+      "wins": 371,
+      "losses": 357
     },
     {
       "time": null,
@@ -180,9 +180,9 @@
       "tier": "Grandmaster",
       "division": 1,
       "lp": 1550,
-      "lpGained": 1129,
-      "wins": 136,
-      "losses": 110
+      "lpGained": 4350,
+      "wins": 206,
+      "losses": 167
     },
     {
       "time": null,
@@ -191,9 +191,9 @@
       "tier": "Emerald",
       "division": 3,
       "lp": 15,
-      "lpGained": 418,
-      "wins": 175,
-      "losses": 157
+      "lpGained": 2115,
+      "wins": 488,
+      "losses": 471
     },
     {
       "time": null,
@@ -202,9 +202,9 @@
       "tier": "Diamond",
       "division": 4,
       "lp": 87,
-      "lpGained": 83,
-      "wins": 245,
-      "losses": 242
+      "lpGained": 2487,
+      "wins": 367,
+      "losses": 351
     },
     {
       "time": null,
@@ -213,9 +213,9 @@
       "tier": "Emerald",
       "division": 3,
       "lp": 95,
-      "lpGained": 98,
-      "wins": 95,
-      "losses": 91
+      "lpGained": 2195,
+      "wins": 298,
+      "losses": 299
     },
     {
       "time": null,
@@ -260,9 +260,9 @@
       "tier": "Diamond",
       "division": 2,
       "lp": 17,
-      "lpGained": 99,
-      "wins": 20,
-      "losses": 16
+      "lpGained": 2617,
+      "wins": 63,
+      "losses": 48
     },
     {
       "time": null,
@@ -289,9 +289,9 @@
       "tier": "Platinum",
       "division": 2,
       "lp": 78,
-      "lpGained": 165,
-      "wins": 38,
-      "losses": 31
+      "lpGained": 1878,
+      "wins": 88,
+      "losses": 78
     },
     {
       "time": null,
@@ -300,9 +300,9 @@
       "tier": "Emerald",
       "division": 3,
       "lp": 33,
-      "lpGained": -150,
-      "wins": 4,
-      "losses": 11
+      "lpGained": 2133,
+      "wins": 259,
+      "losses": 260
     },
     {
       "time": null,
@@ -311,9 +311,9 @@
       "tier": "Grandmaster",
       "division": 1,
       "lp": 1433,
-      "lpGained": 182,
-      "wins": 227,
-      "losses": 227
+      "lpGained": 4233,
+      "wins": 620,
+      "losses": 574
     },
     {
       "time": null,
@@ -322,9 +322,9 @@
       "tier": "Platinum",
       "division": 4,
       "lp": 78,
-      "lpGained": -105,
-      "wins": 12,
-      "losses": 18
+      "lpGained": 1678,
+      "wins": 67,
+      "losses": 58
     },
     {
       "time": null,
@@ -333,9 +333,9 @@
       "tier": "Silver",
       "division": 2,
       "lp": 2,
-      "lpGained": 330,
-      "wins": 38,
-      "losses": 31
+      "lpGained": 1002,
+      "wins": 56,
+      "losses": 54
     },
     {
       "time": null,
@@ -344,9 +344,9 @@
       "tier": "Platinum",
       "division": 4,
       "lp": 16,
-      "lpGained": 126,
-      "wins": 91,
-      "losses": 88
+      "lpGained": 1616,
+      "wins": 337,
+      "losses": 349
     },
     {
       "time": null,
@@ -373,9 +373,9 @@
       "tier": "Platinum",
       "division": 2,
       "lp": 91,
-      "lpGained": 381,
-      "wins": 15,
-      "losses": 9
+      "lpGained": 1891,
+      "wins": 17,
+      "losses": 12
     },
     {
       "time": null,
@@ -402,9 +402,9 @@
       "tier": "Emerald",
       "division": 3,
       "lp": 79,
-      "lpGained": -73,
-      "wins": 8,
-      "losses": 12
+      "lpGained": 2179,
+      "wins": 51,
+      "losses": 46
     },
     {
       "time": null,
@@ -413,9 +413,9 @@
       "tier": "Platinum",
       "division": 4,
       "lp": 83,
-      "lpGained": -317,
-      "wins": 35,
-      "losses": 48
+      "lpGained": 1683,
+      "wins": 168,
+      "losses": 166
     },
     {
       "time": null,
@@ -424,9 +424,9 @@
       "tier": "Gold",
       "division": 2,
       "lp": 35,
-      "lpGained": 44,
-      "wins": 3,
-      "losses": 1
+      "lpGained": 1435,
+      "wins": 36,
+      "losses": 34
     },
     {
       "time": null,
@@ -453,9 +453,9 @@
       "tier": "Diamond",
       "division": 1,
       "lp": 7,
-      "lpGained": 144,
-      "wins": 50,
-      "losses": 44
+      "lpGained": 2707,
+      "wins": 115,
+      "losses": 105
     },
     {
       "time": null,
@@ -464,9 +464,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 58,
-      "lpGained": 364,
-      "wins": 192,
-      "losses": 176
+      "lpGained": 2058,
+      "wins": 270,
+      "losses": 265
     },
     {
       "time": null,
@@ -475,9 +475,9 @@
       "tier": "Silver",
       "division": 1,
       "lp": 49,
-      "lpGained": 138,
-      "wins": 80,
-      "losses": 75
+      "lpGained": 1149,
+      "wins": 155,
+      "losses": 141
     },
     {
       "time": null,
@@ -486,9 +486,9 @@
       "tier": "Diamond",
       "division": 1,
       "lp": 75,
-      "lpGained": -189,
-      "wins": 48,
-      "losses": 30
+      "lpGained": 2775,
+      "wins": 185,
+      "losses": 128
     },
     {
       "time": null,
@@ -497,9 +497,9 @@
       "tier": "Platinum",
       "division": 2,
       "lp": 36,
-      "lpGained": 31,
-      "wins": 56,
-      "losses": 58
+      "lpGained": 1836,
+      "wins": 186,
+      "losses": 192
     },
     {
       "time": null,
@@ -508,9 +508,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 951,
-      "lpGained": 36,
-      "wins": 219,
-      "losses": 222
+      "lpGained": 3751,
+      "wins": 365,
+      "losses": 347
     },
     {
       "time": null,
@@ -519,9 +519,9 @@
       "tier": "Platinum",
       "division": 1,
       "lp": 53,
-      "lpGained": -103,
-      "wins": 6,
-      "losses": 12
+      "lpGained": 1953,
+      "wins": 154,
+      "losses": 157
     },
     {
       "time": null,
@@ -530,9 +530,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 70,
-      "lpGained": 42,
-      "wins": 352,
-      "losses": 347
+      "lpGained": 2070,
+      "wins": 929,
+      "losses": 918
     },
     {
       "time": null,
@@ -541,9 +541,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 44,
-      "lpGained": 631,
-      "wins": 246,
-      "losses": 221
+      "lpGained": 2844,
+      "wins": 436,
+      "losses": 406
     },
     {
       "time": null,
@@ -551,10 +551,10 @@
       "profileIconId": 7136,
       "tier": "Diamond",
       "division": 1,
-      "lp": 27,
-      "lpGained": 112,
-      "wins": 185,
-      "losses": 181
+      "lp": 48,
+      "lpGained": 2748,
+      "wins": 511,
+      "losses": 490
     },
     {
       "time": null,
@@ -574,9 +574,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 1,
-      "lpGained": -53,
-      "wins": 76,
-      "losses": 78
+      "lpGained": 2001,
+      "wins": 369,
+      "losses": 360
     },
     {
       "time": null,
@@ -585,9 +585,9 @@
       "tier": "Challenger",
       "division": 1,
       "lp": 2391,
-      "lpGained": 1200,
-      "wins": 206,
-      "losses": 179
+      "lpGained": 5191,
+      "wins": 436,
+      "losses": 355
     },
     {
       "time": null,
@@ -596,9 +596,9 @@
       "tier": "Emerald",
       "division": 2,
       "lp": 31,
-      "lpGained": -29,
-      "wins": 157,
-      "losses": 160
+      "lpGained": 2231,
+      "wins": 331,
+      "losses": 336
     },
     {
       "time": null,
@@ -607,9 +607,9 @@
       "tier": "Gold",
       "division": 3,
       "lp": 79,
-      "lpGained": 412,
-      "wins": 146,
-      "losses": 132
+      "lpGained": 1379,
+      "wins": 350,
+      "losses": 351
     },
     {
       "time": null,
@@ -618,9 +618,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 713,
-      "lpGained": 774,
-      "wins": 325,
-      "losses": 312
+      "lpGained": 3513,
+      "wins": 447,
+      "losses": 448
     },
     {
       "time": null,
@@ -629,9 +629,9 @@
       "tier": "Emerald",
       "division": 1,
       "lp": 75,
-      "lpGained": 120,
-      "wins": 18,
-      "losses": 12
+      "lpGained": 2375,
+      "wins": 21,
+      "losses": 14
     },
     {
       "time": null,
@@ -640,9 +640,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 0,
-      "lpGained": -101,
-      "wins": 355,
-      "losses": 361
+      "lpGained": 2000,
+      "wins": 710,
+      "losses": 722
     },
     {
       "time": null,
@@ -651,9 +651,9 @@
       "tier": "Emerald",
       "division": 4,
       "lp": 66,
-      "lpGained": 541,
-      "wins": 93,
-      "losses": 88
+      "lpGained": 2066,
+      "wins": 111,
+      "losses": 98
     },
     {
       "time": null,
@@ -662,9 +662,9 @@
       "tier": "Emerald",
       "division": 1,
       "lp": 54,
-      "lpGained": -26,
-      "wins": 16,
-      "losses": 17
+      "lpGained": 2354,
+      "wins": 288,
+      "losses": 266
     },
     {
       "time": null,
@@ -673,9 +673,9 @@
       "tier": "Master",
       "division": 1,
       "lp": 0,
-      "lpGained": 613,
-      "wins": 113,
-      "losses": 110
+      "lpGained": 2800,
+      "wins": 133,
+      "losses": 120
     },
     {
       "time": null,
@@ -684,9 +684,9 @@
       "tier": "Diamond",
       "division": 3,
       "lp": 56,
-      "lpGained": -3,
-      "wins": 49,
-      "losses": 48
+      "lpGained": 2556,
+      "wins": 277,
+      "losses": 298
     }
   ]
 }
