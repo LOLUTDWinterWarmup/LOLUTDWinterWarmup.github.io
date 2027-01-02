@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T23:19:41.512046Z",
+  "lastUpdated": "2027-01-02T00:23:13.101000Z",
   "players": [
     {
       "time": null,
@@ -73,10 +73,10 @@
       "profileIconId": 581,
       "tier": "Diamond",
       "division": 3,
-      "lp": 52,
-      "lpGained": 2552,
+      "lp": 31,
+      "lpGained": 2531,
       "wins": 559,
-      "losses": 557
+      "losses": 558
     },
     {
       "time": null,
@@ -204,10 +204,10 @@
       "riotId": "LegAcyCoolBro#1021",
       "profileIconId": 7070,
       "tier": "Emerald",
-      "division": 3,
-      "lp": 95,
-      "lpGained": 2195,
-      "wins": 299,
+      "division": 2,
+      "lp": 15,
+      "lpGained": 2215,
+      "wins": 300,
       "losses": 300
     },
     {
@@ -227,9 +227,9 @@
       "profileIconId": 3569,
       "tier": "Diamond",
       "division": 2,
-      "lp": 59,
-      "lpGained": 2659,
-      "wins": 69,
+      "lp": 81,
+      "lpGained": 2681,
+      "wins": 70,
       "losses": 53
     },
     {
@@ -392,9 +392,9 @@
       "profileIconId": 5029,
       "tier": "Platinum",
       "division": 2,
-      "lp": 34,
-      "lpGained": 1834,
-      "wins": 187,
+      "lp": 53,
+      "lpGained": 1853,
+      "wins": 188,
       "losses": 193
     },
     {
